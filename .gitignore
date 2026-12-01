@@ -1,0 +1,19 @@
+# Environments
+.env
+.envrc
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+#cache
+__pycache__/
+*.pyc
+
+#archivos
+.~lock.*#   
+/datos/
+*.zip
+.ipynb_checkpoints/
